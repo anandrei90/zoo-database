@@ -1,0 +1,74 @@
+Wertebereiche für DB Zoo Pirmasens:
+
+Einheiten Gewicht (der Tiere)
+t
+kg
+g
+
+
+Einheiten Groesse (der Tiere)
+m
+cm
+mm
+
+
+Einheiten für die Futter- / Lagermengen (des eingekauften bzw. des eingelagerten Futters)
+Ballen
+Rollen
+Stück
+Sack
+kg
+g
+
+
+Einheiten Groesse (des Geheges)
+m2
+m3
+
+
+Währungen (mit der das eingekaufte Futter abgerechnet wird)
+Euro
+US-Dollar
+Australischer Dollar
+Pfund Sterling
+
+
+Anrede (für Mitarbeiter, Ärzte, Lieferanten)
+Herr 
+Frau
+
+
+Titel (für Mitarbeiter, Ärzte, Lieferanten)
+Dr.
+Dr. med.
+Prof.
+Prof. Dr.
+
+
+Vertretungsgründe (für Mitarbeiter)
+Krankheit
+Urlaub
+Schwangerschaft
+Fortbildung
+Sonstige
+
+
+MwSt. Satz in Prozent
+19
+7
+
+
+ja / nein (für alle ja / nein Felder: im Zoo geboren, etc.))
+Ja
+Nein
+
+
+Geschlecht 1 (Mitarbeiter)
+männlich
+weiblich
+
+
+Geschlecht 2 (Tiere)
+männlich
+weiblich
+zwitter	
